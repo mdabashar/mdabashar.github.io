@@ -94,6 +94,7 @@
     <li><a href="#awards">Awards</a></li>
     <li><a href="#activities">Activities</a></li>
     <li><a href="#research">Research</a></li>
+    <li><a href="#projects">Projects</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#media">Media</a></li>
     <li><a href="#mentorship">Mentorship</a></li>
@@ -310,24 +311,6 @@
       <li><strong>Label-efficient learning</strong> active learning, semi-supervised methods, transfer learning and domain adaptation.</li>
     </ul>
 
-    <h3>Selected projects</h3>
-    <div class="tablewrap">
-      <table>
-        <thead>
-          <tr><th>Project</th><th>Period</th><th>Partner / funder</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Biomedical multi-omics modelling</td><td>2023 – present</td><td>MACSYS; QUT Burns and Trauma Laboratory</td></tr>
-          <tr><td>Multi-modal data representation</td><td>2021 – present</td><td>QUT Centre for Data Science</td></tr>
-          <tr><td>AI against modern slavery</td><td>2025 – 2026</td><td>International collaboration</td></tr>
-          <tr><td>Social media for cyber-threat intelligence</td><td>2021 – 2026</td><td>QUT Centre for Data Science</td></tr>
-          <tr><td>Repatriation of Indigenous ancestral human remains</td><td>2021 – 2026</td><td>Australian National University; ARC Discovery</td></tr>
-          <tr><td>Predictive maintenance</td><td>2021 – 2022</td><td>Verton; Innovative Manufacturing CRC</td></tr>
-          <tr><td>Online abuse detection and public health discourse</td><td>2018 – 2022</td><td>QUT IFE, CDS and Digital Observatory</td></tr>
-        </tbody>
-      </table>
-    </div>
-
     <h3>Research into practice</h3>
     <p style="font-size:.93rem;color:var(--muted)">
       Several of these engagements were delivered under non-disclosure agreements, so the systems
@@ -339,6 +322,198 @@
       <li><strong>Abusive student feedback detection</strong> a system now in operational use at QUT.</li>
       <li><strong>Energy Queensland</strong> Bayesian uncertainty-aware propensity-to-pay models guiding customer intervention strategies.</li>
     </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="lede">Applied projects with industry, government and research partners, the method
+      programmes behind them, and software I have built. Several partner projects were delivered
+      under non-disclosure agreements (marked NDA), so the systems exist but the papers do not.
+      Papers are listed in full on the <a href="publications.html">publications page</a>.</p>
+
+    <h3 class="pgroup">Industry and commercial AI</h3>
+    <div class="pgrid">
+      <article class="proj">
+        <div class="proj-head"><h4>Robotic Marketer</h4><span class="when">2018 – 2019</span></div>
+        <p class="where">Marketing Eye</p>
+        <p>Machine learning that generates marketing strategies automatically. Delivered in February 2019 and adopted by companies including SAP, Oracle and Hungry Jack's.</p>
+        <ul class="ptags"><li class="hl">Commercialised</li><li>NDA</li></ul>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Bias detection in workplace text</h4><span class="when">2020</span></div>
+        <p class="where">iShield.AI (USA)</p>
+        <p>Deep learning that flags biased language in workplace messages, taken from inception to deployment. I developed the core model; the product was included on the Slack App Directory and used by Fortune 500 companies.</p>
+        <ul class="ptags"><li class="hl">Commercialised</li></ul>
+        <p class="papers">Paper: AusDM 2021.</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Propensity-to-pay modelling</h4><span class="when">2019 – 2020</span></div>
+        <p class="where">Energy Queensland</p>
+        <p>Bayesian neural network models of how likely a customer is to pay their electricity bill, used to guide customer intervention. I proposed adding uncertainty estimates so the model could say "I don't know", and the partner adopted it.</p>
+        <ul class="ptags"><li>Energy</li><li>Uncertainty</li></ul>
+        <p class="papers">Paper: <em>Intelligent Systems with Applications</em>, 2023.</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Predictive maintenance</h4><span class="when">2021 – 2022</span></div>
+        <p class="where">Verton Technologies; Innovative Manufacturing CRC</p>
+        <p>Data-stream models that detect anomalies in suspended-load systems before they become failures, built on GAN-based time-series anomaly detection.</p>
+        <ul class="ptags"><li>Industry 4.0</li><li>Time series</li></ul>
+        <p class="papers">Papers: TAnoGAN (IEEE SSCI 2020, my most-cited paper); ALGAN (<em>International Journal of Data Science and Analytics</em>, 2025).</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Industry report value extraction</h4><span class="when">2022 – 2023</span></div>
+        <p class="where">Geological Survey of Queensland</p>
+        <p>Deep-learning language models that extract useful information from thousands of historical geological and mining reports.</p>
+        <ul class="ptags"><li>Government</li><li>Information extraction</li></ul>
+        <p class="papers">Paper: GAN-IE (WISE 2023).</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Cadastral survey digitisation</h4><span class="when">2023 – 2024</span></div>
+        <p class="where">Bennett + Bennett</p>
+        <p>Computer vision and OCR that turn scanned land survey plans into structured data. The proof of concept was validated on 121 survey plans.</p>
+        <ul class="ptags"><li>Computer vision</li><li>NDA</li></ul>
+      </article>
+    </div>
+
+    <h3 class="pgroup">Health, life sciences and agriculture</h3>
+    <div class="pgrid">
+      <article class="proj">
+        <div class="proj-head"><h4>Whole-cell modelling</h4><span class="when">2025 – present</span></div>
+        <p class="where">MACSYS, ARC Centre of Excellence for the Mathematical Analysis of Cellular Systems</p>
+        <p>Biomedical relation extraction and multi-omics fusion for modelling cellular systems, with biologists, mathematicians, statisticians and physicists across five universities. Includes a public <a href="https://mdabashar.github.io/signalling_pathway/">knowledge base of phosphorylation-mediated signalling</a> that links model predictions to their PubMed and Europe PMC sources.</p>
+        <ul class="ptags"><li>Biology</li><li>Relation extraction</li></ul>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Burn healing prediction</h4><span class="when">2023 – 2025</span></div>
+        <p class="where">QUT Burns and Trauma Laboratory</p>
+        <p>Multimodal and multi-omics fusion to predict how burns will heal. Funded by a QUT Centre for Data Science Second Byte grant.</p>
+        <ul class="ptags"><li>Health</li><li>Multi-omics</li></ul>
+        <p class="papers">Paper: <em>BMC Bioinformatics</em>, 2025.</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Mango disease detection</h4><span class="when">Ongoing</span></div>
+        <p class="where">Gazipur Agricultural University, Bangladesh</p>
+        <p>I lead the machine learning on a field dataset of 25,741 images of mango leaves, inflorescences and fruit in 19 classes. The screening app built on it is deployed for field testing in Bangladesh, and the dataset supports student industry research projects at QUT.</p>
+        <ul class="ptags"><li>Agriculture</li><li>Computer vision</li></ul>
+      </article>
+    </div>
+
+    <h3 class="pgroup">Security, society and responsible AI</h3>
+    <div class="pgrid">
+      <article class="proj">
+        <div class="proj-head"><h4>Cyber threat intelligence</h4><span class="when">2021 – 2026</span></div>
+        <p class="where">QUT Centre for Data Science; Oracle Labs Australia</p>
+        <p>Topic modelling and label-efficient entity recognition that pick out emerging cyber threats from social media, validated on the Log4Shell vulnerability.</p>
+        <ul class="ptags"><li>Security</li><li>NLP</li></ul>
+        <p class="papers">Papers: <em>Intelligent Systems with Applications</em>, 2023; <em>Knowledge-Based Systems</em>, 2025; <em>Expert Systems with Applications</em>, 2026.</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Online abuse and public health discourse</h4><span class="when">2018 – 2022</span></div>
+        <p class="where">QUT Institute for Future Environments, Centre for Data Science and Digital Observatory</p>
+        <p>Detecting misogyny and hate speech from small training sets, and tracking COVID-19 topics, sentiment and misinformation on social media. Ten publications, first place in the HASOC'19 hate speech challenge, and research featured in more than 200 national and international outlets.</p>
+        <ul class="ptags"><li class="hl">200+ media outlets</li><li>Online safety</li></ul>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Abusive student feedback detection</h4><span class="when">2023</span></div>
+        <p class="where">Queensland University of Technology</p>
+        <p>A system that screens abusive comments out of student evaluation of teaching surveys before staff read them. I built the machine learning model; my co-authors designed the staff review process.</p>
+        <ul class="ptags"><li class="hl">In operational use at QUT</li></ul>
+        <p class="papers">Paper: <em>Assessment &amp; Evaluation in Higher Education</em>, 2023.</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>AI against modern slavery</h4><span class="when">2025 – 2026</span></div>
+        <p class="where">International collaboration</p>
+        <p>Large language models that review corporate modern slavery statements across jurisdictions, distil specialised models, and answer questions that go beyond bare compliance. I lead a 2026 QUT Centre for Data Science Research Sprint award on this work.</p>
+        <ul class="ptags"><li>LLMs</li><li>Compliance</li></ul>
+        <p class="papers">Papers: ACL 2025; <em>Expert Systems with Applications</em>, 2026; <em>Data &amp; Policy</em>, 2026.</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Repatriation of Indigenous ancestral remains</h4><span class="when">2021 – 2026</span></div>
+        <p class="where">Australian National University; ARC Discovery</p>
+        <p>An informed neural network that finds historical documentation to support the repatriation of Indigenous ancestral human remains. Covered by QUT and the <em>National Indigenous Times</em>.</p>
+        <ul class="ptags"><li>Digital humanities</li></ul>
+        <p class="papers">Paper: <em>Social Science Computer Review</em>, 2023.</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Corporate disclosure and stakeholder response</h4><span class="when">2025</span></div>
+        <p class="where">With Dr Husain Akareem, Department of Marketing, Macquarie University</p>
+        <p>As lead investigator: themes and sentiment detected in Fortune 500 sustainability and Sustainable Development Goal disclosures, related to profitability, share price and corporate reputation. Funded by a QUT Centre for Data Science Second Byte grant.</p>
+        <ul class="ptags"><li>Business</li><li>Text analytics</li></ul>
+      </article>
+    </div>
+
+    <h3 class="pgroup">Machine learning methods</h3>
+    <div class="pgrid">
+      <article class="proj">
+        <div class="proj-head"><h4>Multimodal data representation</h4><span class="when">2021 – present</span></div>
+        <p class="where">QUT Centre for Data Science</p>
+        <p>Fusion methods for multimodal and multi-omics data that stop a model from leaning too heavily on its strongest modality, including gated, uncertainty-guided and deep-kernel fusion.</p>
+        <ul class="ptags"><li>Multimodal</li></ul>
+        <p class="papers">Papers include <em>Neural Networks</em> (2024, 2026) and <em>Pattern Recognition</em> (2025).</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Label-efficient text classification</h4><span class="when">2021 – present</span></div>
+        <p class="where">QUT</p>
+        <p>Accurate text classifiers when labelled data is scarce: active learning for fine-tuning, uncertainty-based consistency regularisation, and GAN-based augmentation for semi-supervised learning.</p>
+        <ul class="ptags"><li>Few labels</li></ul>
+        <p class="papers">Papers: ACM <em>TIST</em>, 2021; <em>Knowledge-Based Systems</em>, 2025; <em>Intelligent Systems with Applications</em>, 2026.</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Early classification of longitudinal data</h4><span class="when">2020 – 2025</span></div>
+        <p class="where">QUT</p>
+        <p>Generative adversarial networks that impute missing values so longitudinal records can be classified early and reliably.</p>
+        <ul class="ptags"><li>Time series</li><li>GANs</li></ul>
+        <p class="papers">Papers: ACM <em>TKDD</em>, 2024; <em>Data Science and Engineering</em>, 2024.</p>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>Interpreting discovered knowledge</h4><span class="when">2013 – 2017</span></div>
+        <p class="where">PhD research; ARC Discovery</p>
+        <p>A personalised ontology framework that maps patterns mined from text to ontology concepts so that people can understand them.</p>
+        <ul class="ptags"><li>Text mining</li></ul>
+        <p class="papers">Papers include <em>Data Mining and Knowledge Discovery</em>, 2018, and IEEE/WIC/ACM Web Intelligence 2016 (second-best paper award).</p>
+      </article>
+    </div>
+
+    <h3 class="pgroup">Software and apps</h3>
+    <div class="pgrid">
+      <article class="proj">
+        <div class="proj-head"><h4>Mango Disease and Pest Screening app</h4><span class="when">2026</span></div>
+        <p class="where">With Gazipur Agricultural University</p>
+        <p>A mobile app (Expo and React Native) with a back end that runs the disease model. Deployed for field testing in Bangladesh.</p>
+        <ul class="ptags"><li class="hl">Field testing</li><li>Mobile</li></ul>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4><a href="https://mdabashar.github.io/WayStep/">Waystep</a></h4><span class="when">2026</span></div>
+        <p class="where">Personal travel planner</p>
+        <p>Plan a trip step by step, from flights and trains to hotels and transfers, with AI-assisted planning and sign-in with sync. Free, and in use by real users.</p>
+        <ul class="ptags"><li class="hl">In use</li><li>Web app</li></ul>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4><a href="https://logicaiservices.com/">LogicAI Services</a></h4><span class="when">2026</span></div>
+        <p class="where">Prototype</p>
+        <p>A website for a business automation and software development service, published by continuous deployment from GitHub, used to test customer interest.</p>
+        <ul class="ptags"><li>Prototype</li><li>Web</li></ul>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4><a href="https://archademix.com/">Archademix</a></h4><span class="when">2026</span></div>
+        <p class="where">Tutoring startup</p>
+        <p>A website with online booking and calendar confirmations, in use by a tutoring startup.</p>
+        <ul class="ptags"><li class="hl">In use</li><li>Web</li></ul>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>SMS-based admission registration</h4><span class="when">2010 – 2013</span></div>
+        <p class="where">Comilla University, Bangladesh</p>
+        <p>Text-message registration for the university admission test, usable without internet access, by more than 40,000 students each year.</p>
+        <ul class="ptags"><li class="hl">40,000+ students a year</li></ul>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h4>the GRID</h4><span class="when">2008 – 2010</span></div>
+        <p class="where">Structured Data Systems Limited; launched by Vodacom South Africa</p>
+        <p>Backend for a location-aware social networking platform that reached about 2 million users. The team won the New Telecommunications Service of the Year Award 2008 (Dubai).</p>
+        <ul class="ptags"><li class="hl">Award-winning</li><li>Mobile</li></ul>
+      </article>
+    </div>
+    <p class="lede" style="font-size:.9rem">I have also built two small-business websites pro bono.</p>
   </section>
 
   <section id="publications">
@@ -460,7 +635,7 @@
 
   <footer>
     © 2026 Md Abul Bashar · Brisbane, Australia ·
-    <a href="publications.html">Publications</a> · Last updated November 2026
+    <a href="publications.html">Publications</a> · Last updated December 2026
   </footer>
 
 </main>
